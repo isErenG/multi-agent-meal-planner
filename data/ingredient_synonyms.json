@@ -1,0 +1,321 @@
+{
+  "description": "Ingredient synonyms mapping to canonical IDs",
+  "ingredients": [
+    {
+      "canonical_id": "ing:chicken_breast",
+      "display_name": "Chicken Breast",
+      "synonyms": ["chicken breasts", "boneless chicken breast", "skinless chicken breast", "chicken fillet", "chicken cutlet"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:chicken_thigh",
+      "display_name": "Chicken Thigh",
+      "synonyms": ["chicken thighs", "bone-in chicken thigh", "boneless chicken thigh"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:ground_beef",
+      "display_name": "Ground Beef",
+      "synonyms": ["minced beef", "beef mince", "hamburger meat", "ground chuck"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:beef_sirloin",
+      "display_name": "Beef Sirloin",
+      "synonyms": ["sirloin steak", "sirloin", "beef steak"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:salmon",
+      "display_name": "Salmon",
+      "synonyms": ["salmon fillet", "fresh salmon", "atlantic salmon", "salmon steak"],
+      "category": "protein",
+      "allergens": ["fish"]
+    },
+    {
+      "canonical_id": "ing:eggs",
+      "display_name": "Eggs",
+      "synonyms": ["egg", "large eggs", "whole eggs", "fresh eggs"],
+      "category": "protein",
+      "allergens": ["egg"]
+    },
+    {
+      "canonical_id": "ing:tofu",
+      "display_name": "Tofu",
+      "synonyms": ["firm tofu", "silken tofu", "bean curd", "extra firm tofu"],
+      "category": "protein",
+      "allergens": ["soy"]
+    },
+    {
+      "canonical_id": "ing:turkey_deli_meat",
+      "display_name": "Turkey Deli Meat",
+      "synonyms": ["sliced turkey", "turkey breast deli", "turkey cold cuts"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:black_beans",
+      "display_name": "Black Beans",
+      "synonyms": ["canned black beans", "black turtle beans"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:chickpeas",
+      "display_name": "Chickpeas",
+      "synonyms": ["garbanzo beans", "canned chickpeas", "chick peas"],
+      "category": "protein",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:greek_yogurt",
+      "display_name": "Greek Yogurt",
+      "synonyms": ["plain greek yogurt", "yogurt", "natural yogurt", "strained yogurt"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:milk",
+      "display_name": "Milk",
+      "synonyms": ["whole milk", "2% milk", "skim milk", "low-fat milk"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:butter",
+      "display_name": "Butter",
+      "synonyms": ["unsalted butter", "salted butter", "stick butter"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:parmesan_cheese",
+      "display_name": "Parmesan Cheese",
+      "synonyms": ["parmesan", "parmigiano reggiano", "grated parmesan"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:feta_cheese",
+      "display_name": "Feta Cheese",
+      "synonyms": ["feta", "crumbled feta"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:sour_cream",
+      "display_name": "Sour Cream",
+      "synonyms": ["light sour cream"],
+      "category": "dairy",
+      "allergens": ["dairy"]
+    },
+    {
+      "canonical_id": "ing:rice_white",
+      "display_name": "White Rice",
+      "synonyms": ["rice", "long grain rice", "jasmine rice", "basmati rice", "white rice"],
+      "category": "grains",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:quinoa",
+      "display_name": "Quinoa",
+      "synonyms": ["white quinoa", "red quinoa", "tri-color quinoa"],
+      "category": "grains",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:pasta",
+      "display_name": "Pasta",
+      "synonyms": ["spaghetti", "penne", "fusilli", "rigatoni", "linguine"],
+      "category": "grains",
+      "allergens": ["gluten"]
+    },
+    {
+      "canonical_id": "ing:oats",
+      "display_name": "Rolled Oats",
+      "synonyms": ["oatmeal", "old fashioned oats", "quick oats", "oats"],
+      "category": "grains",
+      "allergens": ["gluten"]
+    },
+    {
+      "canonical_id": "ing:bread",
+      "display_name": "Bread",
+      "synonyms": ["white bread", "whole wheat bread", "sliced bread", "sandwich bread"],
+      "category": "grains",
+      "allergens": ["gluten"]
+    },
+    {
+      "canonical_id": "ing:tortillas",
+      "display_name": "Tortillas",
+      "synonyms": ["flour tortilla", "corn tortillas", "wheat tortillas", "wraps"],
+      "category": "grains",
+      "allergens": ["gluten"]
+    },
+    {
+      "canonical_id": "ing:onion",
+      "display_name": "Onion",
+      "synonyms": ["onions", "yellow onion", "white onion", "sweet onion"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:garlic",
+      "display_name": "Garlic",
+      "synonyms": ["garlic cloves", "fresh garlic", "minced garlic", "cloves"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:tomato",
+      "display_name": "Tomato",
+      "synonyms": ["tomatoes", "fresh tomatoes", "roma tomatoes", "vine tomatoes"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:broccoli",
+      "display_name": "Broccoli",
+      "synonyms": ["broccoli florets", "fresh broccoli"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:spinach",
+      "display_name": "Spinach",
+      "synonyms": ["fresh spinach", "baby spinach", "spinach leaves"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:bell_pepper",
+      "display_name": "Bell Pepper",
+      "synonyms": ["bell peppers", "red pepper", "green pepper", "yellow pepper", "capsicum"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:cucumber",
+      "display_name": "Cucumber",
+      "synonyms": ["cucumbers", "english cucumber"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:carrot",
+      "display_name": "Carrot",
+      "synonyms": ["carrots", "baby carrots"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:celery",
+      "display_name": "Celery",
+      "synonyms": ["celery stalks", "celery ribs"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:potato",
+      "display_name": "Potato",
+      "synonyms": ["potatoes", "russet potato", "yukon gold"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:zucchini",
+      "display_name": "Zucchini",
+      "synonyms": ["courgette", "summer squash"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:lettuce",
+      "display_name": "Lettuce",
+      "synonyms": ["romaine lettuce", "iceberg lettuce", "leaf lettuce", "romaine"],
+      "category": "vegetable",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:banana",
+      "display_name": "Banana",
+      "synonyms": ["bananas", "ripe banana"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:lemon",
+      "display_name": "Lemon",
+      "synonyms": ["lemons", "fresh lemon", "lemon juice"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:lime",
+      "display_name": "Lime",
+      "synonyms": ["limes", "fresh lime", "lime juice"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:avocado",
+      "display_name": "Avocado",
+      "synonyms": ["avocados", "ripe avocado", "hass avocado"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:berries",
+      "display_name": "Mixed Berries",
+      "synonyms": ["mixed berries", "fresh berries", "berry mix"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:cherry_tomatoes",
+      "display_name": "Cherry Tomatoes",
+      "synonyms": ["grape tomatoes", "mini tomatoes"],
+      "category": "fruit",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:olive_oil",
+      "display_name": "Olive Oil",
+      "synonyms": ["extra virgin olive oil", "evoo", "virgin olive oil"],
+      "category": "oil",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:sesame_oil",
+      "display_name": "Sesame Oil",
+      "synonyms": ["toasted sesame oil", "dark sesame oil"],
+      "category": "oil",
+      "allergens": ["sesame"]
+    },
+    {
+      "canonical_id": "ing:soy_sauce",
+      "display_name": "Soy Sauce",
+      "synonyms": ["soya sauce", "light soy sauce", "low sodium soy sauce"],
+      "category": "seasoning",
+      "allergens": ["soy", "gluten"]
+    },
+    {
+      "canonical_id": "ing:honey",
+      "display_name": "Honey",
+      "synonyms": ["raw honey", "pure honey"],
+      "category": "seasoning",
+      "allergens": []
+    },
+    {
+      "canonical_id": "ing:peanut_butter",
+      "display_name": "Peanut Butter",
+      "synonyms": ["natural peanut butter", "creamy peanut butter"],
+      "category": "prepared",
+      "allergens": ["peanut"]
+    }
+  ]
+}
+

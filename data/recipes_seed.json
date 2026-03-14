@@ -1,0 +1,259 @@
+{
+  "recipes": [
+    {
+      "id": "oats_greek_yogurt",
+      "name": "Greek Yogurt Overnight Oats",
+      "category": "Breakfast",
+      "area": "American",
+      "instructions": "1. Combine oats, Greek yogurt, and milk in a jar.\n2. Add honey and vanilla.\n3. Mix well and refrigerate overnight.\n4. Top with fresh berries before serving.",
+      "ingredients": [
+        {"name": "rolled oats", "measure": "1/2 cup"},
+        {"name": "Greek yogurt", "measure": "1/2 cup"},
+        {"name": "milk", "measure": "1/2 cup"},
+        {"name": "honey", "measure": "1 tbsp"},
+        {"name": "vanilla extract", "measure": "1/2 tsp"},
+        {"name": "mixed berries", "measure": "1/4 cup"}
+      ],
+      "tags": ["breakfast", "quick", "healthy", "high-protein"]
+    },
+    {
+      "id": "scrambled_eggs_toast",
+      "name": "Scrambled Eggs with Toast",
+      "category": "Breakfast",
+      "area": "American",
+      "instructions": "1. Beat eggs with salt and pepper.\n2. Cook in butter over medium heat, stirring gently.\n3. Toast bread and butter lightly.\n4. Serve eggs on or alongside toast.",
+      "ingredients": [
+        {"name": "eggs", "measure": "3"},
+        {"name": "butter", "measure": "1 tbsp"},
+        {"name": "bread", "measure": "2 slices"},
+        {"name": "salt", "measure": "1/4 tsp"},
+        {"name": "black pepper", "measure": "1/8 tsp"}
+      ],
+      "tags": ["breakfast", "quick", "high-protein"]
+    },
+    {
+      "id": "chicken_rice_bowl",
+      "name": "Teriyaki Chicken Rice Bowl",
+      "category": "Main",
+      "area": "Asian",
+      "instructions": "1. Season chicken with salt and pepper.\n2. Cook chicken in a hot pan until done.\n3. Add teriyaki sauce and coat chicken.\n4. Serve over steamed rice with vegetables.",
+      "ingredients": [
+        {"name": "chicken breast", "measure": "6 oz"},
+        {"name": "white rice", "measure": "1 cup cooked"},
+        {"name": "soy sauce", "measure": "2 tbsp"},
+        {"name": "honey", "measure": "1 tbsp"},
+        {"name": "garlic", "measure": "2 cloves"},
+        {"name": "broccoli", "measure": "1 cup"},
+        {"name": "sesame seeds", "measure": "1 tsp"}
+      ],
+      "tags": ["dinner", "lunch", "asian", "high-protein"]
+    },
+    {
+      "id": "grilled_salmon_veggies",
+      "name": "Grilled Salmon with Roasted Vegetables",
+      "category": "Main",
+      "area": "Mediterranean",
+      "instructions": "1. Season salmon with olive oil, lemon, and herbs.\n2. Grill salmon for 4-5 minutes per side.\n3. Toss vegetables with olive oil and roast at 400F.\n4. Serve salmon over vegetables.",
+      "ingredients": [
+        {"name": "salmon fillet", "measure": "6 oz"},
+        {"name": "olive oil", "measure": "2 tbsp"},
+        {"name": "lemon", "measure": "1"},
+        {"name": "zucchini", "measure": "1 medium"},
+        {"name": "bell pepper", "measure": "1"},
+        {"name": "cherry tomatoes", "measure": "1 cup"},
+        {"name": "garlic", "measure": "3 cloves"},
+        {"name": "fresh herbs", "measure": "2 tbsp"}
+      ],
+      "tags": ["dinner", "mediterranean", "healthy", "high-protein"]
+    },
+    {
+      "id": "beef_stir_fry",
+      "name": "Beef and Vegetable Stir Fry",
+      "category": "Main",
+      "area": "Asian",
+      "instructions": "1. Slice beef thinly against the grain.\n2. Stir fry beef in hot oil until browned.\n3. Add vegetables and sauce.\n4. Cook until vegetables are crisp-tender.\n5. Serve over rice.",
+      "ingredients": [
+        {"name": "beef sirloin", "measure": "8 oz"},
+        {"name": "soy sauce", "measure": "3 tbsp"},
+        {"name": "sesame oil", "measure": "1 tbsp"},
+        {"name": "garlic", "measure": "3 cloves"},
+        {"name": "ginger", "measure": "1 inch"},
+        {"name": "bell pepper", "measure": "1"},
+        {"name": "broccoli", "measure": "2 cups"},
+        {"name": "carrots", "measure": "2"},
+        {"name": "white rice", "measure": "1 cup cooked"}
+      ],
+      "tags": ["dinner", "asian", "high-protein"]
+    },
+    {
+      "id": "pasta_marinara",
+      "name": "Pasta with Marinara Sauce",
+      "category": "Main",
+      "area": "Italian",
+      "instructions": "1. Cook pasta according to package directions.\n2. Sauté garlic in olive oil.\n3. Add crushed tomatoes and simmer.\n4. Season with basil and oregano.\n5. Toss pasta with sauce.",
+      "ingredients": [
+        {"name": "pasta", "measure": "8 oz"},
+        {"name": "canned tomatoes", "measure": "1 can"},
+        {"name": "garlic", "measure": "4 cloves"},
+        {"name": "olive oil", "measure": "2 tbsp"},
+        {"name": "basil", "measure": "1/4 cup"},
+        {"name": "oregano", "measure": "1 tsp"},
+        {"name": "parmesan cheese", "measure": "1/4 cup"}
+      ],
+      "tags": ["dinner", "lunch", "italian", "vegetarian"]
+    },
+    {
+      "id": "chicken_salad_wrap",
+      "name": "Chicken Caesar Salad Wrap",
+      "category": "Main",
+      "area": "American",
+      "instructions": "1. Grill or bake chicken breast.\n2. Slice chicken and toss with romaine and dressing.\n3. Add parmesan and croutons.\n4. Wrap in a large tortilla.",
+      "ingredients": [
+        {"name": "chicken breast", "measure": "4 oz"},
+        {"name": "romaine lettuce", "measure": "2 cups"},
+        {"name": "Caesar dressing", "measure": "2 tbsp"},
+        {"name": "parmesan cheese", "measure": "2 tbsp"},
+        {"name": "croutons", "measure": "1/4 cup"},
+        {"name": "flour tortilla", "measure": "1 large"}
+      ],
+      "tags": ["lunch", "quick", "high-protein"]
+    },
+    {
+      "id": "vegetable_soup",
+      "name": "Hearty Vegetable Soup",
+      "category": "Soup",
+      "area": "American",
+      "instructions": "1. Sauté onion, celery, and carrots.\n2. Add broth and bring to boil.\n3. Add remaining vegetables and simmer.\n4. Season to taste.",
+      "ingredients": [
+        {"name": "vegetable broth", "measure": "4 cups"},
+        {"name": "carrots", "measure": "2"},
+        {"name": "celery", "measure": "2 stalks"},
+        {"name": "onion", "measure": "1"},
+        {"name": "potatoes", "measure": "2"},
+        {"name": "green beans", "measure": "1 cup"},
+        {"name": "canned tomatoes", "measure": "1 cup"},
+        {"name": "garlic", "measure": "3 cloves"}
+      ],
+      "tags": ["lunch", "dinner", "vegetarian", "healthy"]
+    },
+    {
+      "id": "quinoa_buddha_bowl",
+      "name": "Quinoa Buddha Bowl",
+      "category": "Main",
+      "area": "Mediterranean",
+      "instructions": "1. Cook quinoa according to package.\n2. Roast chickpeas with spices.\n3. Arrange quinoa, chickpeas, and veggies in bowl.\n4. Drizzle with tahini dressing.",
+      "ingredients": [
+        {"name": "quinoa", "measure": "1 cup cooked"},
+        {"name": "chickpeas", "measure": "1/2 cup"},
+        {"name": "cucumber", "measure": "1/2"},
+        {"name": "cherry tomatoes", "measure": "1/2 cup"},
+        {"name": "avocado", "measure": "1/2"},
+        {"name": "spinach", "measure": "1 cup"},
+        {"name": "tahini", "measure": "2 tbsp"},
+        {"name": "lemon", "measure": "1/2"}
+      ],
+      "tags": ["lunch", "dinner", "vegetarian", "vegan", "healthy"]
+    },
+    {
+      "id": "turkey_sandwich",
+      "name": "Turkey and Avocado Sandwich",
+      "category": "Sandwich",
+      "area": "American",
+      "instructions": "1. Toast bread lightly.\n2. Layer turkey, avocado, lettuce, and tomato.\n3. Add mustard or mayo.\n4. Close and slice diagonally.",
+      "ingredients": [
+        {"name": "turkey deli meat", "measure": "4 oz"},
+        {"name": "whole wheat bread", "measure": "2 slices"},
+        {"name": "avocado", "measure": "1/2"},
+        {"name": "lettuce", "measure": "2 leaves"},
+        {"name": "tomato", "measure": "2 slices"},
+        {"name": "mustard", "measure": "1 tbsp"}
+      ],
+      "tags": ["lunch", "quick", "high-protein"]
+    },
+    {
+      "id": "banana_smoothie",
+      "name": "Banana Protein Smoothie",
+      "category": "Breakfast",
+      "area": "American",
+      "instructions": "1. Add all ingredients to blender.\n2. Blend until smooth.\n3. Add ice if desired.\n4. Serve immediately.",
+      "ingredients": [
+        {"name": "banana", "measure": "1"},
+        {"name": "Greek yogurt", "measure": "1/2 cup"},
+        {"name": "milk", "measure": "1 cup"},
+        {"name": "peanut butter", "measure": "2 tbsp"},
+        {"name": "honey", "measure": "1 tbsp"}
+      ],
+      "tags": ["breakfast", "snack", "quick", "high-protein"]
+    },
+    {
+      "id": "hummus_veggie_plate",
+      "name": "Hummus and Veggie Plate",
+      "category": "Snack",
+      "area": "Mediterranean",
+      "instructions": "1. Arrange hummus in center of plate.\n2. Cut vegetables into sticks.\n3. Arrange vegetables around hummus.\n4. Drizzle olive oil on hummus.",
+      "ingredients": [
+        {"name": "hummus", "measure": "1/2 cup"},
+        {"name": "carrots", "measure": "2"},
+        {"name": "cucumber", "measure": "1"},
+        {"name": "bell pepper", "measure": "1"},
+        {"name": "celery", "measure": "2 stalks"},
+        {"name": "olive oil", "measure": "1 tsp"}
+      ],
+      "tags": ["snack", "vegetarian", "vegan", "healthy"]
+    },
+    {
+      "id": "lemon_herb_chicken",
+      "name": "Lemon Herb Roasted Chicken",
+      "category": "Main",
+      "area": "Mediterranean",
+      "instructions": "1. Marinate chicken in lemon, herbs, and olive oil.\n2. Roast at 425F for 25-30 minutes.\n3. Rest 5 minutes before slicing.\n4. Serve with roasted potatoes.",
+      "ingredients": [
+        {"name": "chicken thighs", "measure": "1 lb"},
+        {"name": "lemon", "measure": "2"},
+        {"name": "garlic", "measure": "4 cloves"},
+        {"name": "olive oil", "measure": "3 tbsp"},
+        {"name": "rosemary", "measure": "2 sprigs"},
+        {"name": "thyme", "measure": "4 sprigs"},
+        {"name": "potatoes", "measure": "1 lb"}
+      ],
+      "tags": ["dinner", "mediterranean", "high-protein"]
+    },
+    {
+      "id": "black_bean_tacos",
+      "name": "Black Bean Tacos",
+      "category": "Main",
+      "area": "Mexican",
+      "instructions": "1. Season and warm black beans.\n2. Warm tortillas.\n3. Fill with beans, salsa, and toppings.\n4. Add fresh cilantro and lime.",
+      "ingredients": [
+        {"name": "black beans", "measure": "1 can"},
+        {"name": "corn tortillas", "measure": "6"},
+        {"name": "salsa", "measure": "1/2 cup"},
+        {"name": "avocado", "measure": "1"},
+        {"name": "sour cream", "measure": "1/4 cup"},
+        {"name": "cilantro", "measure": "1/4 cup"},
+        {"name": "lime", "measure": "1"},
+        {"name": "cheese", "measure": "1/2 cup"}
+      ],
+      "tags": ["dinner", "lunch", "mexican", "vegetarian"]
+    },
+    {
+      "id": "greek_salad",
+      "name": "Classic Greek Salad",
+      "category": "Salad",
+      "area": "Mediterranean",
+      "instructions": "1. Chop vegetables into bite-sized pieces.\n2. Add olives and feta cheese.\n3. Dress with olive oil, lemon, and oregano.\n4. Toss gently and serve.",
+      "ingredients": [
+        {"name": "cucumber", "measure": "1"},
+        {"name": "tomatoes", "measure": "2"},
+        {"name": "red onion", "measure": "1/4"},
+        {"name": "bell pepper", "measure": "1"},
+        {"name": "feta cheese", "measure": "4 oz"},
+        {"name": "kalamata olives", "measure": "1/4 cup"},
+        {"name": "olive oil", "measure": "3 tbsp"},
+        {"name": "oregano", "measure": "1 tsp"}
+      ],
+      "tags": ["lunch", "side", "vegetarian", "mediterranean", "healthy"]
+    }
+  ]
+}
+

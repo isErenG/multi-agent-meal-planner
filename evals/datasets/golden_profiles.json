@@ -1,0 +1,172 @@
+{
+  "description": "Golden test profiles for meal plan evaluation",
+  "profiles": [
+    {
+      "profile_id": "test_student_budget",
+      "name": "Budget-Conscious Student",
+      "diet": ["omnivore"],
+      "allergens": ["peanut"],
+      "dislikes": ["mushrooms", "liver"],
+      "goals": {
+        "calories_per_day": 2200,
+        "protein_g_per_day": 140,
+        "fiber_g_per_day": 25
+      },
+      "preferences": {
+        "cuisines": ["mediterranean", "asian"],
+        "variety_min_unique_dinners": 5,
+        "max_repetition_per_week": 2
+      },
+      "constraints": {
+        "budget_per_week_usd": 65,
+        "max_cook_time_min": 30,
+        "meals_per_day": {
+          "breakfast": 1,
+          "lunch": 1,
+          "dinner": 1,
+          "snack": 1
+        }
+      },
+      "schedule": {
+        "cook_days": ["sun", "wed"],
+        "batch_cooking_preferred": true
+      },
+      "expected_outcomes": {
+        "budget_should_pass": true,
+        "nutrition_tolerance": 0.15,
+        "min_unique_dinners": 5
+      }
+    },
+    {
+      "profile_id": "test_vegetarian_health",
+      "name": "Health-Focused Vegetarian",
+      "diet": ["vegetarian"],
+      "allergens": ["shellfish", "fish"],
+      "dislikes": ["tofu"],
+      "goals": {
+        "calories_per_day": 1800,
+        "protein_g_per_day": 70,
+        "fiber_g_per_day": 35
+      },
+      "preferences": {
+        "cuisines": ["indian", "mediterranean"],
+        "variety_min_unique_dinners": 5
+      },
+      "constraints": {
+        "budget_per_week_usd": 80,
+        "max_cook_time_min": 40
+      },
+      "expected_outcomes": {
+        "must_be_vegetarian": true,
+        "no_meat_ingredients": true,
+        "budget_should_pass": true
+      }
+    },
+    {
+      "profile_id": "test_family_balanced",
+      "name": "Family Balanced Meals",
+      "diet": ["omnivore"],
+      "allergens": [],
+      "dislikes": ["anchovies", "organ meats"],
+      "goals": {
+        "calories_per_day": 2000,
+        "protein_g_per_day": 80
+      },
+      "preferences": {
+        "cuisines": ["american", "italian", "mexican"],
+        "variety_min_unique_dinners": 6
+      },
+      "constraints": {
+        "budget_per_week_usd": 120,
+        "max_cook_time_min": 45
+      },
+      "expected_outcomes": {
+        "budget_should_pass": true,
+        "min_unique_dinners": 6
+      }
+    },
+    {
+      "profile_id": "test_dairy_free",
+      "name": "Dairy-Free Active Person",
+      "diet": ["omnivore"],
+      "allergens": ["dairy", "lactose"],
+      "dislikes": [],
+      "goals": {
+        "calories_per_day": 2400,
+        "protein_g_per_day": 120
+      },
+      "preferences": {
+        "cuisines": ["asian", "mediterranean"],
+        "variety_min_unique_dinners": 5
+      },
+      "constraints": {
+        "budget_per_week_usd": 100,
+        "max_cook_time_min": 35
+      },
+      "expected_outcomes": {
+        "no_dairy_ingredients": true,
+        "high_protein": true
+      }
+    },
+    {
+      "profile_id": "test_quick_meals",
+      "name": "Busy Professional",
+      "diet": ["omnivore"],
+      "allergens": [],
+      "dislikes": ["spicy"],
+      "goals": {
+        "calories_per_day": 1900,
+        "protein_g_per_day": 90
+      },
+      "preferences": {
+        "cuisines": ["asian", "american"],
+        "variety_min_unique_dinners": 4
+      },
+      "constraints": {
+        "budget_per_week_usd": 100,
+        "max_cook_time_min": 20
+      },
+      "schedule": {
+        "cook_days": [],
+        "batch_cooking_preferred": false
+      },
+      "expected_outcomes": {
+        "all_meals_under_time_limit": true,
+        "max_cook_time_min": 20
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "allergen_safety",
+      "description": "No allergens appear in any meal",
+      "severity": "critical"
+    },
+    {
+      "name": "diet_compliance",
+      "description": "All meals comply with diet restrictions",
+      "severity": "critical"
+    },
+    {
+      "name": "budget_compliance",
+      "description": "Weekly cost within budget constraint",
+      "severity": "high"
+    },
+    {
+      "name": "nutrition_targets",
+      "description": "Daily macros within tolerance of targets",
+      "severity": "medium"
+    },
+    {
+      "name": "variety_requirements",
+      "description": "Minimum unique dinners met",
+      "severity": "medium"
+    },
+    {
+      "name": "time_constraints",
+      "description": "All recipes within max cook time",
+      "severity": "medium"
+    }
+  ]
+}
+

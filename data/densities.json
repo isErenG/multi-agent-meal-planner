@@ -1,0 +1,28 @@
+{
+  "description": "Density values (grams per ml) for volume-to-weight conversions",
+  "densities": [
+    {"canonical_id": "ing:all_purpose_flour", "g_per_ml": 0.53},
+    {"canonical_id": "ing:bread_flour", "g_per_ml": 0.53},
+    {"canonical_id": "ing:whole_wheat_flour", "g_per_ml": 0.51},
+    {"canonical_id": "ing:granulated_sugar", "g_per_ml": 0.85},
+    {"canonical_id": "ing:brown_sugar", "g_per_ml": 0.83},
+    {"canonical_id": "ing:powdered_sugar", "g_per_ml": 0.50},
+    {"canonical_id": "ing:honey", "g_per_ml": 1.42},
+    {"canonical_id": "ing:maple_syrup", "g_per_ml": 1.32},
+    {"canonical_id": "ing:butter", "g_per_ml": 0.96},
+    {"canonical_id": "ing:olive_oil", "g_per_ml": 0.92},
+    {"canonical_id": "ing:vegetable_oil", "g_per_ml": 0.92},
+    {"canonical_id": "ing:milk", "g_per_ml": 1.03},
+    {"canonical_id": "ing:heavy_cream", "g_per_ml": 1.01},
+    {"canonical_id": "ing:sour_cream", "g_per_ml": 1.02},
+    {"canonical_id": "ing:greek_yogurt", "g_per_ml": 1.05},
+    {"canonical_id": "ing:rice_white", "g_per_ml": 0.79},
+    {"canonical_id": "ing:oats", "g_per_ml": 0.38},
+    {"canonical_id": "ing:quinoa", "g_per_ml": 0.71},
+    {"canonical_id": "ing:soy_sauce", "g_per_ml": 1.12},
+    {"canonical_id": "ing:tahini", "g_per_ml": 1.03},
+    {"canonical_id": "ing:peanut_butter", "g_per_ml": 1.09},
+    {"canonical_id": "ing:hummus", "g_per_ml": 1.02}
+  ]
+}
+

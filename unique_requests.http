@@ -1,0 +1,281 @@
+@baseUrl = http://localhost:8000
+
+### 1) High-protein gym couple (omnivore, higher calories, Mediterranean + Asian, medium budget)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_gym_couple_001",
+    "name": "Gym Couple",
+    "diet": ["omnivore"],
+    "allergens": [],
+    "dislikes": ["mushrooms"],
+    "goals": {
+      "calories_per_day": 2600,
+      "protein_g_per_day": 170,
+      "fiber_g_per_day": 30
+    },
+    "preferences": {
+      "cuisines": ["mediterranean", "asian"],
+      "variety_min_unique_dinners": 6,
+      "max_repetition_per_week": 1
+    },
+    "constraints": {
+      "budget_per_week_usd": 140,
+      "max_cook_time_min": 35
+    },
+    "schedule": {
+      "cook_days": ["sun", "wed"],
+      "time_windows": ["18:00-20:00"],
+      "batch_cooking_preferred": true
+    }
+  },
+  "max_iterations": 6
+}
+
+### 2) Vegetarian family of 4 (vegetarian, kid-friendly, higher variety, moderate budget)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_veg_family_004",
+    "name": "Vegetarian Family (4)",
+    "diet": ["vegetarian"],
+    "allergens": ["peanut"],
+    "dislikes": ["spicy"],
+    "goals": {
+      "calories_per_day": 2100,
+      "protein_g_per_day": 85,
+      "fiber_g_per_day": 35
+    },
+    "preferences": {
+      "cuisines": ["italian", "mediterranean", "indian"],
+      "variety_min_unique_dinners": 7,
+      "max_repetition_per_week": 1
+    },
+    "constraints": {
+      "budget_per_week_usd": 125,
+      "max_cook_time_min": 45
+    },
+    "schedule": {
+      "cook_days": ["sun", "wed"],
+      "time_windows": ["17:30-19:30"],
+      "batch_cooking_preferred": true
+    }
+  },
+  "max_iterations": 7
+}
+
+### 3) Vegan student (tight budget, fast cooking, lots of snacks)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_vegan_student_001",
+    "name": "Vegan Student",
+    "diet": ["vegan"],
+    "allergens": ["shellfish"],
+    "dislikes": [],
+    "goals": {
+      "calories_per_day": 1900,
+      "protein_g_per_day": 70,
+      "fiber_g_per_day": 40
+    },
+    "preferences": {
+      "cuisines": ["mexican", "asian"],
+      "variety_min_unique_dinners": 5,
+      "max_repetition_per_week": 2
+    },
+    "constraints": {
+      "budget_per_week_usd": 55,
+      "max_cook_time_min": 20,
+      "meals_per_day": {
+        "breakfast": 1,
+        "lunch": 1,
+        "dinner": 1,
+        "snack": 2
+      }
+    },
+    "schedule": {
+      "cook_days": ["sun"],
+      "time_windows": ["19:00-20:00"],
+      "batch_cooking_preferred": true
+    }
+  },
+  "max_iterations": 6
+}
+
+### 4) Keto (strict carbs, dairy allergy, American + Asian)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_keto_strict_001",
+    "name": "Strict Keto",
+    "diet": ["keto"],
+    "allergens": ["dairy"],
+    "dislikes": ["tofu"],
+    "goals": {
+      "calories_per_day": 2400,
+      "protein_g_per_day": 160,
+      "carbs_g_per_day": 40,
+      "fat_g_per_day": 175
+    },
+    "preferences": {
+      "cuisines": ["american", "asian"],
+      "variety_min_unique_dinners": 6,
+      "max_repetition_per_week": 1
+    },
+    "constraints": {
+      "budget_per_week_usd": 160,
+      "max_cook_time_min": 40
+    },
+    "schedule": {
+      "cook_days": ["sun", "thu"],
+      "time_windows": ["18:30-20:30"],
+      "batch_cooking_preferred": false
+    }
+  },
+  "max_iterations": 7
+}
+
+### 5) Pescatarian (high omega-3, Mediterranean + Japanese, moderate cook time)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_pescatarian_omega3_001",
+    "name": "Pescatarian Omega-3 Focus",
+    "diet": ["pescatarian"],
+    "allergens": [],
+    "dislikes": ["anchovies"],
+    "goals": {
+      "calories_per_day": 2000,
+      "protein_g_per_day": 110,
+      "fiber_g_per_day": 30
+    },
+    "preferences": {
+      "cuisines": ["mediterranean", "japanese"],
+      "variety_min_unique_dinners": 6,
+      "max_repetition_per_week": 2
+    },
+    "constraints": {
+      "budget_per_week_usd": 135,
+      "max_cook_time_min": 35
+    },
+    "schedule": {
+      "cook_days": ["mon", "wed", "sat"],
+      "time_windows": ["18:00-19:30"],
+      "batch_cooking_preferred": false
+    }
+  },
+  "max_iterations": 6
+}
+
+### 6) Paleo (no dairy, no legumes; “simple ingredients”, higher budget)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_paleo_simple_001",
+    "name": "Paleo Simple Ingredients",
+    "diet": ["paleo"],
+    "allergens": ["dairy"],
+    "dislikes": [],
+    "goals": {
+      "calories_per_day": 2200,
+      "protein_g_per_day": 140,
+      "fiber_g_per_day": 28
+    },
+    "preferences": {
+      "cuisines": ["american", "mediterranean"],
+      "variety_min_unique_dinners": 6,
+      "max_repetition_per_week": 1
+    },
+    "constraints": {
+      "budget_per_week_usd": 175,
+      "max_cook_time_min": 50
+    },
+    "schedule": {
+      "cook_days": ["sun", "wed"],
+      "time_windows": ["18:00-21:00"],
+      "batch_cooking_preferred": true
+    }
+  },
+  "max_iterations": 7
+}
+
+### 7) Busy office team meal-prep (omnivore, super fast, batch cooking, low repetition)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_office_team_mealprep_001",
+    "name": "Office Team Meal Prep",
+    "diet": ["omnivore"],
+    "allergens": [],
+    "dislikes": ["spicy"],
+    "goals": {
+      "calories_per_day": 2100,
+      "protein_g_per_day": 120,
+      "fiber_g_per_day": 25
+    },
+    "preferences": {
+      "cuisines": ["italian", "mexican", "asian"],
+      "variety_min_unique_dinners": 4,
+      "max_repetition_per_week": 3
+    },
+    "constraints": {
+      "budget_per_week_usd": 110,
+      "max_cook_time_min": 15
+    },
+    "schedule": {
+      "cook_days": ["sun"],
+      "time_windows": ["16:00-18:00"],
+      "batch_cooking_preferred": true
+    }
+  },
+  "max_iterations": 5
+}
+
+### 8) Elder-friendly (soft foods vibe, low sodium goal, simple cuisines, moderate time)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "compare_elder_low_sodium_001",
+    "name": "Low Sodium, Simple Meals",
+    "diet": ["omnivore"],
+    "allergens": [],
+    "dislikes": ["spicy", "crunchy"],
+    "goals": {
+      "calories_per_day": 1800,
+      "protein_g_per_day": 85,
+      "sodium_mg_per_day": 1500,
+      "fiber_g_per_day": 25
+    },
+    "preferences": {
+      "cuisines": ["american", "mediterranean"],
+      "variety_min_unique_dinners": 5,
+      "max_repetition_per_week": 2
+    },
+    "constraints": {
+      "budget_per_week_usd": 95,
+      "max_cook_time_min": 40
+    },
+    "schedule": {
+      "cook_days": ["sun", "thu"],
+      "time_windows": ["12:00-14:00"],
+      "batch_cooking_preferred": false
+    }
+  },
+  "max_iterations": 6
+}

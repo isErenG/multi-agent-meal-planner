@@ -1,0 +1,228 @@
+# =============================================================================
+# Multi-Agent Meal Planner - API Test Requests
+# =============================================================================
+# Use with VS Code REST Client extension, JetBrains HTTP Client, or similar
+# Run the server first: uvicorn src.main:app --reload
+# =============================================================================
+
+@baseUrl = http://localhost:8000
+
+### =============================================================================
+### HEALTH CHECKS
+### =============================================================================
+
+### Health Check
+GET {{baseUrl}}/health
+
+### Readiness Check
+GET {{baseUrl}}/ready
+
+
+### =============================================================================
+### GET EXAMPLE PROFILES
+### =============================================================================
+
+### Get Example Profiles (useful for testing)
+GET {{baseUrl}}/v1/profiles/examples
+
+
+### =============================================================================
+### MEAL PLAN GENERATION - SYNCHRONOUS (Blocking)
+### =============================================================================
+
+### Simple Plan Request - Budget Student
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "test_student_001",
+    "name": "Budget Student",
+    "diet": ["omnivore"],
+    "allergens": ["peanut"],
+    "dislikes": ["mushrooms"],
+    "goals": {
+      "calories_per_day": 2200,
+      "protein_g_per_day": 120
+    },
+    "preferences": {
+      "cuisines": ["mediterranean", "asian"],
+      "variety_min_unique_dinners": 5
+    },
+    "constraints": {
+      "budget_per_week_usd": 65,
+      "max_cook_time_min": 30
+    }
+  },
+  "max_iterations": 3
+}
+
+### Vegetarian Plan Request
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "test_vegetarian_001",
+    "name": "Health Vegetarian",
+    "diet": ["vegetarian"],
+    "allergens": ["shellfish"],
+    "dislikes": [],
+    "goals": {
+      "calories_per_day": 1800,
+      "protein_g_per_day": 70,
+      "fiber_g_per_day": 35
+    },
+    "preferences": {
+      "cuisines": ["indian", "mediterranean"],
+      "variety_min_unique_dinners": 5
+    },
+    "constraints": {
+      "budget_per_week_usd": 80,
+      "max_cook_time_min": 40
+    }
+  },
+  "max_iterations": 3
+}
+
+### Keto Diet Plan Request
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "test_keto_001",
+    "name": "Keto Enthusiast",
+    "diet": ["keto"],
+    "allergens": ["dairy"],
+    "dislikes": ["tofu"],
+    "goals": {
+      "calories_per_day": 2500,
+      "protein_g_per_day": 180,
+      "carbs_g_per_day": 50,
+      "fat_g_per_day": 180
+    },
+    "preferences": {
+      "cuisines": ["american", "asian"],
+      "variety_min_unique_dinners": 5
+    },
+    "constraints": {
+      "budget_per_week_usd": 150,
+      "max_cook_time_min": 45
+    }
+  },
+  "max_iterations": 3
+}
+
+### Busy Professional - Quick Meals
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "test_busy_001",
+    "name": "Busy Professional",
+    "diet": ["omnivore"],
+    "allergens": [],
+    "dislikes": ["spicy"],
+    "goals": {
+      "calories_per_day": 1900,
+      "protein_g_per_day": 90
+    },
+    "preferences": {
+      "cuisines": ["asian", "mediterranean"],
+      "variety_min_unique_dinners": 4
+    },
+    "constraints": {
+      "budget_per_week_usd": 100,
+      "max_cook_time_min": 20
+    },
+    "schedule": {
+      "cook_days": [],
+      "batch_cooking_preferred": false
+    }
+  },
+  "max_iterations": 3
+}
+
+
+### =============================================================================
+### MEAL PLAN GENERATION - ASYNCHRONOUS (Background Task)
+### =============================================================================
+
+### Start Async Plan Generation
+# @name createPlan
+POST {{baseUrl}}/v1/plan
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "test_async_001",
+    "name": "Test User",
+    "diet": ["omnivore"],
+    "allergens": [],
+    "dislikes": [],
+    "goals": {
+      "calories_per_day": 2000,
+      "protein_g_per_day": 100
+    },
+    "preferences": {
+      "cuisines": ["italian", "mexican"],
+      "variety_min_unique_dinners": 5
+    },
+    "constraints": {
+      "budget_per_week_usd": 100,
+      "max_cook_time_min": 45
+    }
+  },
+  "max_iterations": 1
+}
+
+### Check Plan Status (use task_id from previous response)
+# Replace {task_id} with actual ID from createPlan response
+GET {{baseUrl}}/v1/plan/8b10725c-6471-4235-9bbc-be4a8faa6bc2
+
+
+### =============================================================================
+### RECIPE SEARCH
+### =============================================================================
+
+### Search Recipes - Chicken
+GET {{baseUrl}}/v1/recipes/search?query=chicken&limit=10
+
+### Search Recipes - Vegetarian
+GET {{baseUrl}}/v1/recipes/search?query=vegetarian&limit=10
+
+### Search Recipes - Pasta
+GET {{baseUrl}}/v1/recipes/search?query=pasta&limit=5
+
+### Search Recipes - Salad
+GET {{baseUrl}}/v1/recipes/search?query=salad&limit=5
+
+
+### =============================================================================
+### MINIMAL TEST REQUESTS
+### =============================================================================
+
+### Minimal Plan Request (smallest valid payload)
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "minimal_test"
+  }
+}
+
+### Plan with Custom Week Start
+POST {{baseUrl}}/v1/plan/sync
+Content-Type: application/json
+
+{
+  "profile": {
+    "profile_id": "dated_plan_001",
+    "name": "Dated Plan Test"
+  },
+  "week_start": "2025-01-06"
+}
+

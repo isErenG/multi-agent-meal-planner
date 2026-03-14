@@ -1,0 +1,77 @@
+{
+  "description": "Baseline ingredient prices in USD per 100g. Last updated: 2024-01",
+  "region": "US_national_average",
+  "prices": [
+    {"canonical_id": "ing:chicken_breast", "usd_per_100g": 0.88, "category": "protein"},
+    {"canonical_id": "ing:chicken_thigh", "usd_per_100g": 0.66, "category": "protein"},
+    {"canonical_id": "ing:ground_beef", "usd_per_100g": 1.10, "category": "protein"},
+    {"canonical_id": "ing:salmon", "usd_per_100g": 2.20, "category": "protein"},
+    {"canonical_id": "ing:eggs", "usd_per_100g": 0.40, "category": "protein"},
+    {"canonical_id": "ing:tofu", "usd_per_100g": 0.44, "category": "protein"},
+    {"canonical_id": "ing:turkey_deli_meat", "usd_per_100g": 1.32, "category": "protein"},
+    {"canonical_id": "ing:black_beans", "usd_per_100g": 0.22, "category": "protein"},
+    {"canonical_id": "ing:chickpeas", "usd_per_100g": 0.22, "category": "protein"},
+    
+    {"canonical_id": "ing:milk", "usd_per_100g": 0.13, "category": "dairy"},
+    {"canonical_id": "ing:butter", "usd_per_100g": 0.77, "category": "dairy"},
+    {"canonical_id": "ing:greek_yogurt", "usd_per_100g": 0.66, "category": "dairy"},
+    {"canonical_id": "ing:cheese_cheddar", "usd_per_100g": 1.10, "category": "dairy"},
+    {"canonical_id": "ing:parmesan_cheese", "usd_per_100g": 2.20, "category": "dairy"},
+    {"canonical_id": "ing:feta_cheese", "usd_per_100g": 1.76, "category": "dairy"},
+    {"canonical_id": "ing:sour_cream", "usd_per_100g": 0.44, "category": "dairy"},
+    
+    {"canonical_id": "ing:rice_white", "usd_per_100g": 0.22, "category": "grains"},
+    {"canonical_id": "ing:pasta", "usd_per_100g": 0.22, "category": "grains"},
+    {"canonical_id": "ing:bread", "usd_per_100g": 0.33, "category": "grains"},
+    {"canonical_id": "ing:oats", "usd_per_100g": 0.22, "category": "grains"},
+    {"canonical_id": "ing:quinoa", "usd_per_100g": 0.88, "category": "grains"},
+    {"canonical_id": "ing:tortillas", "usd_per_100g": 0.44, "category": "grains"},
+    
+    {"canonical_id": "ing:onion", "usd_per_100g": 0.22, "category": "vegetable"},
+    {"canonical_id": "ing:garlic", "usd_per_100g": 0.88, "category": "vegetable"},
+    {"canonical_id": "ing:tomato", "usd_per_100g": 0.44, "category": "vegetable"},
+    {"canonical_id": "ing:carrot", "usd_per_100g": 0.22, "category": "vegetable"},
+    {"canonical_id": "ing:broccoli", "usd_per_100g": 0.44, "category": "vegetable"},
+    {"canonical_id": "ing:spinach", "usd_per_100g": 0.88, "category": "vegetable"},
+    {"canonical_id": "ing:bell_pepper", "usd_per_100g": 0.66, "category": "vegetable"},
+    {"canonical_id": "ing:cucumber", "usd_per_100g": 0.33, "category": "vegetable"},
+    {"canonical_id": "ing:potato", "usd_per_100g": 0.22, "category": "vegetable"},
+    {"canonical_id": "ing:zucchini", "usd_per_100g": 0.44, "category": "vegetable"},
+    {"canonical_id": "ing:celery", "usd_per_100g": 0.33, "category": "vegetable"},
+    {"canonical_id": "ing:lettuce", "usd_per_100g": 0.44, "category": "vegetable"},
+    {"canonical_id": "ing:green_beans", "usd_per_100g": 0.44, "category": "vegetable"},
+    
+    {"canonical_id": "ing:banana", "usd_per_100g": 0.15, "category": "fruit"},
+    {"canonical_id": "ing:apple", "usd_per_100g": 0.33, "category": "fruit"},
+    {"canonical_id": "ing:lemon", "usd_per_100g": 0.44, "category": "fruit"},
+    {"canonical_id": "ing:lime", "usd_per_100g": 0.55, "category": "fruit"},
+    {"canonical_id": "ing:avocado", "usd_per_100g": 0.88, "category": "fruit"},
+    {"canonical_id": "ing:berries", "usd_per_100g": 1.10, "category": "fruit"},
+    {"canonical_id": "ing:cherry_tomatoes", "usd_per_100g": 0.66, "category": "fruit"},
+    
+    {"canonical_id": "ing:olive_oil", "usd_per_100g": 0.88, "category": "oil"},
+    {"canonical_id": "ing:vegetable_oil", "usd_per_100g": 0.22, "category": "oil"},
+    {"canonical_id": "ing:sesame_oil", "usd_per_100g": 1.54, "category": "oil"},
+    
+    {"canonical_id": "ing:soy_sauce", "usd_per_100g": 0.22, "category": "seasoning"},
+    {"canonical_id": "ing:honey", "usd_per_100g": 0.88, "category": "seasoning"},
+    {"canonical_id": "ing:salt", "usd_per_100g": 0.02, "category": "seasoning"},
+    {"canonical_id": "ing:black_pepper", "usd_per_100g": 0.44, "category": "seasoning"},
+    {"canonical_id": "ing:garlic_powder", "usd_per_100g": 0.66, "category": "seasoning"},
+    {"canonical_id": "ing:oregano", "usd_per_100g": 0.88, "category": "seasoning"},
+    {"canonical_id": "ing:basil", "usd_per_100g": 1.10, "category": "seasoning"},
+    {"canonical_id": "ing:cilantro", "usd_per_100g": 0.88, "category": "seasoning"},
+    {"canonical_id": "ing:ginger", "usd_per_100g": 0.88, "category": "seasoning"},
+    
+    {"canonical_id": "ing:hummus", "usd_per_100g": 0.66, "category": "prepared"},
+    {"canonical_id": "ing:salsa", "usd_per_100g": 0.44, "category": "prepared"},
+    {"canonical_id": "ing:tahini", "usd_per_100g": 1.10, "category": "prepared"},
+    {"canonical_id": "ing:peanut_butter", "usd_per_100g": 0.55, "category": "prepared"},
+    {"canonical_id": "ing:mustard", "usd_per_100g": 0.33, "category": "prepared"},
+    
+    {"canonical_id": "ing:canned_tomatoes", "usd_per_100g": 0.22, "category": "canned"},
+    {"canonical_id": "ing:vegetable_broth", "usd_per_100g": 0.11, "category": "canned"},
+    {"canonical_id": "ing:olives", "usd_per_100g": 1.10, "category": "canned"}
+  ]
+}
+
